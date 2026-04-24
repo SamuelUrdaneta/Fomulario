@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Formulários</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>FORMULÁRIOS</h1>
+    <h2>1-Conceito de Formulários</h2>
+    <p>Formulários em HTML são usados para coletar dados do usuário, como login, cadastro ou envio de informações.</p>
+    <h2>2-Tag << form>></h2>
+
+    <p>A tag << form>> serve para agrupar os campos. </p>
+    <p><b>action</b>: para onde os dados vão </p>
+    <p><b>method</b>: como é enviado</p>
+
+    <form action="Exemplo formulario" method="POST">
+        <h2>3. Elementos do Formulário</h2>
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome">
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email">
+        <label for="senha">Senha:</label>
+        <input type="password" id="senha" name="senha">
+        <label for="idade">Idade:</label>
+        <input type="number" id="idade" name="idade">
+        <label for="mensagem">Mensagem:</label>
+        <textarea id="mensagem" name="mensagem"></textarea>
+        <label for="curso">Curso:</label>
+        <select id="curso" name="curso">
+            <option>-SELECIONE-</option>
+            <option>Ds(Desemvolvimento de sistemas)</option>
+            <option>STEAM</option>
+            <option>FG(fundamentos Gerais)</option>
+        </select>
+        <button type="submit">Enviar</button>
+
+    </form>
+
+</body>
+
+</html>
